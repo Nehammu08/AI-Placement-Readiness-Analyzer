@@ -1,0 +1,39 @@
+{
+  "accuracy_percent": 76.7,
+  "student_report": {
+    "student_id": "S001",
+    "cgpa": 6.69,
+    "attendance": 62.1,
+    "readiness_score": 5.61,
+    "category": "Average",
+    "placement_chance_percent": 57.2,
+    "suggestions": [
+      "Improve your CGPA by focusing on core subjects",
+      "Improve your attendance",
+      "Do an internship to gain experience",
+      "Improve your communication skills",
+      "Practise aptitude questions regularly"
+    ],
+    "company_readiness": {
+      "Service company": "Gap in aptitude",
+      "Product company": "Gap in cgpa, coding",
+      "Analytics company": "Gap in cgpa, aptitude"
+    }
+  },
+  "batch_summary": {
+    "total_students": 300,
+    "average_score": 6.18,
+    "students_at_risk": 42,
+    "category_count": {
+      "Good": 151,
+      "Average": 133,
+      "Excellent": 14,
+      "Low": 2
+    },
+    "top_3": [
+      "S127",
+      "S231",
+      "S068"
+    ]
+  }
+}
